@@ -1,0 +1,10 @@
+/* Google Fonts removed to fix ERR_BLOCKED_BY_CLIENT. If you need these specific fonts, install them locally via tools like @fontsource/bebas-neue */
+
+@theme {
+  --font-chakra: "Chakra Petch", sans-serif;
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-nunito: "Nunito Sans", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+}
+
+@import "tailwindcss";
